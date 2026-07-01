@@ -3854,7 +3854,7 @@
 #define MASK_MIPS_PREF 0xe000707f
 /* BUNDLE custom instruction.  */
 #define MATCH_APRET 0x0000000b
-#define MASK_APRET 0x0000007f
+#define MASK_APRET 0xffffffff
 /* Unprivileged Counter/Timers CSR addresses.  */
 #define CSR_CYCLE 0xc00
 #define CSR_TIME 0xc01
